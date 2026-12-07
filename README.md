@@ -7,10 +7,9 @@
 <h3 align="center">welcome</h3>
 
 <p align="center">
-  i'm into Python, rust, bit of C# and tinkering with Raspberry Pis & Linux.<br>
-  happy to chat if u want to join one of the discords below. <br>
+  i'm into Python, rust, c, c++ and tinkering with Raspberry Pis & Linux.<br>
+  happy to chat if u want to join the discord below. <br>
   I use arch linux on my laptop. i have a repo with my config files for hyprland <br>
-  (i make a lot of terminal app projects btw)
 </p>
 
 ---
@@ -76,22 +75,6 @@ my Arch Linux + Hyprland setup. Configs for the window manager, terminal, waybar
   <img src="https://visitor-badge.laobi.icu/badge?page_id=markart25.markdots" />
 </p>
 
-
-###  [penknife](https://github.com/markart25/penknife)
-a tiny TUI launcher for your pentest toolkit — pick a tool, pick a preset, launch.
-
-<p align="center">
-  <img src="https://img.shields.io/github/stars/markart25/penknife?style=plastic" />
-  <img src="https://img.shields.io/github/forks/markart25/penknife?style=plastic" />
-  <img src="https://img.shields.io/github/issues/markart25/penknife?style=plastic" />
-  <img src="https://img.shields.io/github/last-commit/markart25/penknife?style=plastic" />
-  <img src="https://img.shields.io/github/repo-size/markart25/penknife?style=plastic" />
-  <img src="https://img.shields.io/github/languages/top/markart25/penknife?style=plastic" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=markart25.penknife" />
-</p>
-
-
----
 
 ## Stats
 
